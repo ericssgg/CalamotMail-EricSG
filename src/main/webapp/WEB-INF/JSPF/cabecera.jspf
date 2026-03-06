@@ -1,0 +1,28 @@
+<%-- any content can be specified here e.g.: --%>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark px-4 py-2 mb-4 shadow">
+    <div class="container-fluid d-flex justify-content-between align-items-center">
+        <a class="navbar-brand fs-4 fw-bold" href="home.jsp">
+            <i class="bi bi-envelope-at-fill me-2"></i>CalamotMail
+        </a>
+
+        <div class="d-flex align-items-center gap-3">
+            <div class="btn-group btn-group-sm">
+                <a href="?lang=ca" class="btn btn-outline-info">CA</a>
+                <a href="?lang=es" class="btn btn-outline-info">ES</a>
+            </div>
+
+            <div class="d-flex gap-2">
+                <a href="home.jsp" class="btn btn-light btn-sm">
+                    <i class="bi bi-house-door"></i> Inici
+                </a>
+                <a href="perfil.jsp" class="btn btn-secondary btn-sm">
+                    <i class="bi bi-person"></i> Perfil
+                </a>
+                <a href="login.jsp" class="btn btn-danger btn-sm">
+                    <i class="bi bi-box-arrow-right"></i> Sortir
+                </a>
+            </div>
+        </div>
+    </div>
+</nav>
